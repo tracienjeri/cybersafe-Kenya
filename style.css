@@ -1,0 +1,156 @@
+/* GENERAL WEBSITE STYLING */
+
+body {
+    background-color: #081525;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+/* MAIN HEADING */
+
+h1 {
+    color: #00c8ff;
+    font-size: 42px;
+}
+
+/* SECTION HEADINGS */
+
+h2 {
+    color: #38bdf8;
+}
+
+/* SUBHEADINGS */
+
+h3 {
+    color: #7dd3fc;
+}
+
+/* PARAGRAPHS */
+
+p {
+    color: #d1dbe8;
+    line-height: 1.7;
+}
+
+/* NAVIGATION BAR */
+
+nav {
+    background-color: #10243b;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+nav a {
+    color: #00c8ff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+/* CONTENT CARDS */
+
+.content-card {
+    background-color: #10243b;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #1e4568;
+}
+
+/* QUIZ STYLING */
+
+.quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.quiz-options label {
+    background-color: #081525;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #1e4568;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.quiz-options label:hover {
+    background-color: #163653;
+    border-color: #00c8ff;
+}
+
+.quiz-options input {
+    margin-right: 10px;
+    accent-color: #00c8ff;
+}
+
+#submit-quiz {
+    background-color: #00c8ff;
+    color: #081525;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#submit-quiz:hover {
+    background-color: #38bdf8;
+}
+
+#quiz-result {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #00c8ff;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #10243b;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 1px solid #1e4568;
+    border-radius: 10px;
+}
+
+footer p {
+    color: #7dd3fc;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .content-card {
+        padding: 18px;
+    }
+
+}
